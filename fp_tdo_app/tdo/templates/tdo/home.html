@@ -1,0 +1,59 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="{% static 'tdo/icons/fai.png' %}" type="image/png">
+    <title>Dodo</title>
+</head>
+<body>
+
+    <style>body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #1b1a1a;
+    }
+    h1 {
+        color: white;
+        text-align: center;
+        padding: 20px;
+        font-family: fantasy;
+        margin-top: 15%;
+    }
+span{
+    color: #348536;
+}
+.log{
+        display: inline-block;
+        margin: 20px auto;
+        padding: 10px 20px;
+        background-color: #348536;
+        color: white;
+        text-decoration: none;
+        border-radius: 5px;
+        font-size: 16px;
+        margin-left: 43%;
+}
+.reg {
+        display: inline-block;
+        margin: 20px auto;
+        padding: 10px 20px;
+        background-color: #008CBA;
+        color: white;
+        text-decoration: none;
+        border-radius: 5px;
+        font-size: 16px;
+        margin-left: 10px;
+}
+
+</style>
+
+    <h1>Welcome to the<span>  dOdO</span></h1>
+    <a class="log"href="{% url 'login' %}">Login</a>
+    <a class="reg"href="{% url 'register' %}">Register</a>
+
+    
+</body>
+</html>
